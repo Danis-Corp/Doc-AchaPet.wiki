@@ -1,1 +1,2 @@
-# Bem-vindo à Wiki do AchaPet!
+# Bem-vindo(a) à Wiki do AchaPet!
+_by `Danis Corp.`_

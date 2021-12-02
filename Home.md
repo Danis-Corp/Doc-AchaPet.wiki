@@ -20,7 +20,7 @@ Expo é uma framework open-source e uma plataforma universal para aplicações R
 Node.js é um software de código aberto, multiplataforma, baseado no interpretador V8 do Google e que permite a execução de códigos JavaScript fora de um navegador web. O servidor do AchaPet utiliza Node em seu runtime.
 
 #### Express.js
-Express.js é um framework para Node.js que fornece recursos mínimos para construção de servidores web.
+O Express é um framework para aplicativo da web do Node.js mínimo e flexível que fornece um conjunto robusto de recursos para aplicativos web e móvel. O Express fornece uma camada fina de recursos fundamentais para aplicativos da web, sem obscurecer os recursos do Node.js.
 
 #### PostgreSQL
 O PostgreSQL é uma plataforma open-source para a construção de sistemas de bancos de dados relacionais. Ela é utilizada para a construção da base de dados do AchaPet, possibilitando funcionalidades como o cadastro de usuários e animais.

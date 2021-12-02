@@ -4,10 +4,10 @@
 
 Só quem perdeu o seu pet conhece a dor e o desespero que podem surgir de uma situação como essa. O AchaPet tem a missão de facilitar a comunicação entre os donos de um pet perdido e pessoas que podem ter informações sobre ele, fazendo com que mais donos possam ter a sua alegria de volta.
 
-### Nossa missão
+### O aplicativo
 A intenção do aplicativo é fornecer uma interface amigável para o acesso à plataforma AchaPet, possibilitando funcionalidades como o cadastro de usuários, empresas e animais, além da publicação de conteúdos voltados ao universo pet.
 
-### Tecnologias usadas
+### Tecnologias utilizadas
 Essas são as tecnologias usadas no desenvolvimento do AchaPet
 
 #### React Native
